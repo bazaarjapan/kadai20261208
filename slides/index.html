@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173d33">
+  <title>調査スライド｜豊岡市の歴史</title>
+  <style>
+    :root { color-scheme: light; --paper:#f7f4ed; --ink:#183c34; --muted:#486057; --line:#b8c3b8; }
+    * { box-sizing:border-box; }
+    [hidden] { display:none !important; }
+    html { background:var(--paper); color:var(--ink); font-family:"Yu Gothic","Hiragino Kaku Gothic ProN","Meiryo",sans-serif; }
+    body { margin:0; }
+    a { color:var(--ink); text-underline-offset:.2em; }
+    a:hover { text-decoration-thickness:2px; }
+    :focus-visible { outline:3px solid #a44111; outline-offset:4px; }
+    .wrap { width:min(100% - 40px, 1080px); margin:auto; }
+    header { border-bottom:1px solid var(--line); }
+    header .wrap { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+    header a { min-height:52px; display:inline-flex; align-items:center; gap:.45em; font-size:.88rem; font-weight:650; }
+    h1,h2 { font-family:"Yu Mincho","Hiragino Mincho ProN","MS PMincho",serif; }
+    h1 { font-size:clamp(1.65rem,4vw,3rem); line-height:1.32; margin:.65em 0; }
+    .stage { display:grid; }
+    .slide { grid-column:1; margin:0 0 1.5rem; min-width:0; }
+    .slide img { display:block; width:100%; height:auto; background:#ece5d3; }
+    .caption { padding:1rem 0; max-width:52rem; }
+    h2 { font-size:clamp(1.28rem,2.3vw,1.75rem); line-height:1.5; margin:.15em 0; }
+    .number,.sources,.info { font-size:.88rem; color:var(--muted); }
+    .number { letter-spacing:.1em; font-variant-numeric:tabular-nums; margin:0; }
+    .summary { line-height:1.8; margin:.45rem 0 .4rem; }
+    .sources { line-height:1.9; margin:.45rem 0 0; }
+    .info { margin:0 0 2rem; }
+    .controls { display:flex; justify-content:space-between; align-items:center; gap:.5rem; margin:.2rem 0 .85rem; }
+    .controls button { border:1px solid var(--ink); min-width:5.6rem; min-height:44px; padding:0 .8rem; border-radius:4px; color:var(--ink); background:transparent; font:inherit; font-weight:650; cursor:pointer; }
+    .controls button:not([aria-disabled="true"]):hover { background:var(--ink); color:white; }
+    .controls button[aria-disabled="true"] { border-color:var(--line); color:#59685f; cursor:default; }
+    .count { font-size:.93rem; font-variant-numeric:tabular-nums; }
+    .ready .number { display:none; }
+    @media(max-width:580px) {
+      .wrap { width:min(100% - 28px,1080px); }
+      header a { font-size:.8rem; }
+      .stage { display:flex; flex-direction:column; }
+      .slide { margin:0 0 .7rem; }
+    }
+    @media print {
+      header,.controls,.info { display:none !important; }
+      .slide[hidden] { display:block !important; }
+      .slide { break-inside:avoid; page-break-inside:avoid; }
+      .stage { display:block; }
+    }
+  </style>
+</head>
+<body>
+  <header><nav class="wrap" aria-label="資料の移動"><a href="../index.html"><span aria-hidden="true">‹</span> 豊岡市の歴史に戻る</a><a href="../reports/toyooka-slides.pptx" download>PowerPointを保存 <span aria-hidden="true">↓</span></a></nav></header>
+  <main class="wrap">
+    <h1>豊岡市の歴史　調査スライド</h1>
+    <nav id="controls" class="controls" aria-label="スライドの移動" hidden>
+      <button type="button" id="prev" aria-controls="slides">前のスライド</button>
+      <span id="count" class="count" role="status" aria-live="polite" aria-atomic="true"></span>
+      <button type="button" id="next" aria-controls="slides">次のスライド</button>
+    </nav>
+    <div class="stage" id="slides">
+      <article id="slide-1" class="slide" aria-labelledby="caption-1">
+        <img src="slide-1.webp" width="1672" height="941" alt="豊岡の水辺の想像図。山に囲まれた川を、人々が二隻の木の船で進む。" fetchpriority="high" decoding="async">
+        <div class="caption">
+          <p class="number">1 / 4</p>
+          <h2 id="caption-1">豊岡の水辺と人の歴史</h2>
+          <p class="summary">豊岡市出石町の袴狭（はかざ）遺跡で、古墳時代前期の船団を刻んだ木の板が見つかりました。円山川と出石川がつくった湿地に、当時の木製品が残っていました。</p>
+          <p class="sources">出典　<a href="https://www.hyogo-koukohaku.jp/modules/guidance/index.php?action=PageView&amp;language=ja&amp;number=34&amp;parent_category_id=3">兵庫県立考古博物館「板に刻まれた古代船団」</a></p>
+        </div>
+      </article>
+      <article id="slide-2" class="slide" aria-labelledby="caption-2">
+        <img src="slide-2.webp" width="1672" height="941" alt="柳を編む江戸時代の職人と、縄をかけた長方形のふた付きの柳行李。" loading="lazy" decoding="async">
+        <div class="caption">
+          <p class="number">2 / 4</p>
+          <h2 id="caption-2">柳行李が旅の道具になる</h2>
+          <p class="summary">円山川の湿地に自生するコリヤナギは、荷物を入れる柳行李（やなぎごうり）の材料になりました。1763年の旅の案内書には豊岡の土産として登場します。同じ年、豊岡藩は大坂に販売拠点の問屋を置きました。</p>
+          <p class="sources">出典　<a href="https://rekihaku.pref.hyogo.lg.jp/digital_museum/trip/road_tajima/yanagikouri/">兵庫県立歴史博物館「柳行李」</a></p>
+        </div>
+      </article>
+      <article id="slide-3" class="slide" aria-labelledby="caption-3">
+        <img src="slide-3.webp" width="1672" height="941" alt="震災復興後の豊岡をイメージした通り。広い道に沿って、コンクリート造の建物や木造の店が並ぶ。" loading="lazy" decoding="async">
+        <div class="caption">
+          <p class="number">3 / 4</p>
+          <h2 id="caption-3">震災のあと、町をどう建て直したか</h2>
+          <p class="summary">1925年の北但大震災では、建物の倒壊と火災で豊岡と城崎が大きな被害を受けました。豊岡町は復興の際に道路を広げ、鉄筋コンクリート造の耐火建築を取り入れました。</p>
+          <p class="sources">出典　<a href="https://www.city.toyooka.lg.jp/bosai/1019920/kakosaigai/1000670/1000671.html">豊岡市「北但大震災の概要」</a>、<a href="https://web.pref.hyogo.lg.jp/tjk18/machidukuri/hukkoukenchiku.html">兵庫県「豊岡復興建築群の魅力発信」</a></p>
+        </div>
+      </article>
+      <article id="slide-4" class="slide" aria-labelledby="caption-4">
+        <img src="slide-4.webp" width="1672" height="941" alt="川辺のまちを背景に、鞄の職人が工業用ミシンで紺色の生地を縫う挿絵。" loading="lazy" decoding="async">
+        <div class="caption">
+          <p class="number">4 / 4</p>
+          <h2 id="caption-4">豊岡とPORTERをつなぐ職人</h2>
+          <p class="summary">日本政策金融公庫の2010年の調査報告によると、2000年ごろから豊岡のメーカーと吉田カバンの取引が始まり、PORTER製品の一部を豊岡のメーカーが手がけました。個々のバッグを製造した工房までは、この資料では分かりません。</p>
+          <p class="sources">出典　<a href="https://www.jfc.go.jp/n/findings/pdf/soukenrepo_09_03.pdf#page=41">日本政策金融公庫の調査報告（34ページ、PDF）</a>、<a href="https://www.foresight.ext.hitachi.co.jp/_ct/17052142">吉田輝幸氏のインタビュー（日立）</a></p>
+        </div>
+      </article>
+    </div>
+    <p class="info">挿絵は調査内容を説明するためにAIで作成しました。</p>
+  </main>
+  <script>
+    (() => {
+      const slides = Array.from(document.querySelectorAll('.slide'));
+      const previous = document.getElementById('prev');
+      const next = document.getElementById('next');
+      const count = document.getElementById('count');
+      let current = 0;
+
+      function render(index) {
+        current = Math.max(0, Math.min(index, slides.length - 1));
+        slides.forEach((slide, i) => { slide.hidden = i !== current; });
+        previous.setAttribute('aria-disabled', String(current === 0));
+        next.setAttribute('aria-disabled', String(current === slides.length - 1));
+        count.textContent = (current + 1) + ' / ' + slides.length + ' 枚';
+      }
+      function readHash() {
+        const index = slides.findIndex(slide => '#' + slide.id === location.hash);
+        render(index < 0 ? 0 : index);
+      }
+      function select(index) {
+        if (index < 0 || index >= slides.length || current === index) return;
+        render(index);
+        history.replaceState(null, '', '#' + slides[current].id);
+      }
+      previous.addEventListener('click', () => select(current - 1));
+      next.addEventListener('click', () => select(current + 1));
+      document.addEventListener('keydown', event => {
+        if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+        const offsets = {ArrowLeft: -1, ArrowRight: 1};
+        if (!Object.hasOwn(offsets, event.key)) return;
+        event.preventDefault();
+        select(current + offsets[event.key]);
+      });
+      window.addEventListener('hashchange', readHash);
+      readHash();
+      document.body.classList.add('ready');
+      document.getElementById('controls').hidden = false;
+    })();
+  </script>
+</body>
+</html>
